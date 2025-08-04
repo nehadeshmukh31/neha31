@@ -1,0 +1,33 @@
+<style>
+/* ... star-rating, fieldset, label/button styling ... */
+</style>
+<div class="feedback-form-container">
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Rate Your Experience</legend>
+      <div class="star-rating">
+        <input type="radio" id="star5" name="rating" value="5">
+        <label for="star5">★</label>
+        <!-- other stars -->
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>How satisfied are you?</legend>
+      <div class="radio-group">
+        <div class="radio-option">
+          <input type="radio" id="very-satisfied" name="satisfaction" value="very-satisfied">
+          <label for="very‑satisfied">Very Satisfied</label>
+        </div>
+        <!-- other options -->
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Comments & Suggestions</legend>
+      <div class="form-group">
+        <textarea id="comments" name="comments"
+          placeholder="Tell us what you think…"></textarea>
+      </div>
+    </fieldset>
+    <button type="submit" class="submit-btn">Submit Feedback</button>
+  </form>
+</div>
